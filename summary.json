@@ -1,0 +1,23 @@
+{
+    "app_name": "MidnightMunch",
+    "delivery_zone": "Ahmedabad Campus Hostel & PG Zone",
+    "total_orders": 10,
+    "status_counts": {
+        "Completed": 7,
+        "Pending": 2,
+        "Cancelled": 1
+    },
+    "completed_orders": 7,
+    "gross_completed_revenue": 2380,
+    "total_revenue": 2380,
+    "net_completed_revenue_after_discounts": 2294.0,
+    "highest_value_completed_order": {
+        "order_id": 104,
+        "item": "Veg Burger Combo",
+        "amount": 440
+    },
+    "most_frequently_ordered_item": {
+        "item": "Masala Maggi",
+        "count": 2
+    }
+}

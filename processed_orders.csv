@@ -1,0 +1,11 @@
+Order_ID,Item,Category,Quantity,Unit_Price,Status,Total_Amount,Discount,Final_Payable
+101,Paneer Tikka Wrap,Meals,2,180,Completed,360,0,360
+102,Cold Coffee,Drinks,3,120,Completed,360,0,360
+103,Masala Maggi,Meals,5,70,Pending,350,0,350
+104,Veg Burger Combo,Meals,2,220,Completed,440,44.0,396.0
+105,Mango Shake,Drinks,1,110,Completed,110,0,110
+106,Cheese Pizza,Meals,4,250,Cancelled,1000,0,1000
+107,Oreo Shake,Drinks,2,150,Completed,300,0,300
+108,Peri Peri Fries,Meals,3,130,Completed,390,0,390
+109,Masala Maggi,Meals,6,70,Completed,420,42.0,378.0
+110,Iced Tea,Drinks,2,90,Pending,180,0,180
